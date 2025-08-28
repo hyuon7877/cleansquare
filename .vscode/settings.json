@@ -1,0 +1,8 @@
+{
+  "claude.mcpServers": {
+    "task-master": {
+      "command": "/home/user/.npm-global/bin/task-master",
+      "args": []
+    }
+  }
+}
